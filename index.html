@@ -52,20 +52,46 @@
   .event:nth-child(3) h3, .event:nth-child(4) h3 { color: var(--ivory); }
   .event:nth-child(3) > p:not(.event-date), .event:nth-child(4) > p:not(.event-date) { color: #e8dbc1; }
   .event:nth-child(3) a, .event:nth-child(4) a { color: #e2c27f; }
+  .invitation { padding-top: 38px; padding-bottom: 38px; }
+  .events-wrap { padding-top: 38px; padding-bottom: 38px; }
+  .events-wrap { padding-top: 22px; }
+  .invitation { padding-bottom: 16px; }
+  .events-wrap { padding-top: 8px; }
+  .closing { padding-top: 28px; padding-bottom: 28px; }
+  .closing { padding-top: 110px; }
+  .closing > p { top: -55px; }
+  .invitation h1 { margin-top: 52px; }
+  .invitation { overflow: hidden; }
+  .corner-frame { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; pointer-events: none; }
+  .invitation .corner-frame { clip-path: inset(0 0 50% 0); }
+  .closing .corner-frame { clip-path: inset(50% 0 0 0); }
+  .closing > p { position: relative; z-index: 1; }
+  .corner-frame { height: auto; object-fit: contain; }
+  .invitation .corner-frame { top: 0; bottom: auto; }
+  .closing .corner-frame { top: auto; bottom: 0; }
+  .invitation > :not(.corner-frame) { position: relative; z-index: 1; }
+  .floral-divider { display: block; width: 62%; max-width: 300px; height: auto; margin: 26px auto 0; }
+  .vine-border { display: block; width: calc(100% + 56px); height: 76px; margin: 0 -28px 26px; background: url('assets/Madhubani Lotus Vine Border-1.png') center / 228px 76px repeat-x; }
+  .art-section .vine-border { width: 100%; height: 42px; margin: 0 0 10px; background-size: 160px 53px; }
+  .art-section .vine-border:last-child { margin: 10px 0 0; }
 </style>
 </head>
 <body>
 <main>
 <section class="art-section">
+<div class="vine-border" aria-hidden="true"></div>
 <figure class="art-frame">
 <img src="assets/Madhubani Wedding Portrait_ Aneesh & Sayantani.png" alt="Madhubani painting of Bengali bride and groom Aneesh and Sayantani" />
 </figure>
+<div class="vine-border" aria-hidden="true"></div>
 </section>
 <section class="invitation" id="invitation">
-<h1>We joyfully invite you to celebrate the wedding of</h1>
+<img class="corner-frame" src="assets/Madhubani Corner Ornaments Frame-3.png" alt="" aria-hidden="true" />
+<h1>We joyfully invite you to<br />celebrate the wedding of</h1>
 <div class="names"><div class="name-block"><span>Aneesh</span><small>(S/o - Mrs Aparna and Apurba Kumar Paul)</small></div><b>&amp;</b><div class="name-block"><span>Sayantani</span><small>(D/o - Mrs Soma and Siddartha Saha)</small></div></div>
 <p class="invite-copy">Your presence and blessings will make our special occasions even more memorable.</p>
 <p class="family">The Paul Family</p>
+<img class="floral-divider" src="assets/Madhubani Lotus Floral Divider-2.png" alt="" aria-hidden="true" />
 </section>
 <section class="celebrations" id="celebrations">
 <div class="events-wrap">
@@ -78,6 +104,7 @@
 </div>
 </div>
 <div class="closing">
+<img class="corner-frame" src="assets/Madhubani Corner Ornaments Frame-3.png" alt="" aria-hidden="true" />
 <p>We look forward to celebrating these beautiful moments with you.</p>
 </div>
 </section>
