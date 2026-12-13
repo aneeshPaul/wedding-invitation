@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#f8f1df" />
+<meta name="description" content="The wedding invitation of Aneesh and Sayantani." />
+<title>Aneesh & Sayantani | Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  h1 { font-size: 1.8rem; }
+  .names { font-size: 3rem; gap: 10px; margin: 25px 0; }
+  .names b { font-size: 1.7rem; }
+  .name-block small { max-width: none; margin-top: 8px; font-size: .92rem; font-weight: 600; white-space: nowrap; }
+  .invite-copy { font-size: 1.2rem; }
+  .family { margin-top: 25px; font-size: 1.05rem; }
+  .event h3 { font-size: 1.8rem; }
+  .event > p:not(.event-date) { font-size: 1.05rem; }
+  .closing p { font-size: 1.8rem; }
+  .events-heading { margin: 0 0 28px; color: var(--red-dark); font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 600; text-align: center; }
+  .event:nth-child(1) { text-align: left; }
+  .event:nth-child(2), .event:nth-child(3), .event:nth-child(4) { text-align: center; }
+  .event:nth-child(3), .event:nth-child(4) { background: var(--red); border-color: var(--red); }
+  .event:nth-child(4) h3, .event:nth-child(4) > p:not(.event-date) { color: var(--ivory); }
+  .event:nth-child(4) a { color: #e2c27f; }
+  .event-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .event:nth-child(3), .event:nth-child(4) { grid-column: 1 / -1; }
+  .event-grid { gap: 8px; }
+  .event { padding: 16px 12px; }
+  .event h3 { margin: 6px 0 4px; font-size: 1.55rem; }
+  .event > p:not(.event-date) { font-size: .95rem; }
+  .event a { margin-top: 10px; }
+  .event { text-align: center; }
+  .event:nth-child(1) { text-align: center; }
+  .event-date, .event a { font-weight: 700; }
+  .event:nth-child(3), .event:nth-child(4) { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 18px; }
+  .event:nth-child(3) h3, .event:nth-child(4) h3, .event:nth-child(3) a, .event:nth-child(4) a { margin-top: 0; margin-bottom: 0; }
+  .event:nth-child(3), .event:nth-child(4) { grid-column: auto; }
+  .event:nth-child(3), .event:nth-child(4) { flex-direction: column; gap: 5px; }
+  .event:nth-child(3), .event:nth-child(4) { background: rgba(255,249,221,.38); border-color: var(--line); }
+  .event:nth-child(3) h3, .event:nth-child(4) h3 { color: var(--red-dark); }
+  .event:nth-child(3) > p:not(.event-date), .event:nth-child(4) > p:not(.event-date) { color: #594643; }
+  .event:nth-child(3) a, .event:nth-child(4) a { color: var(--red); }
+  .closing { background: var(--ivory); color: var(--ink); padding: 38px 28px; }
+  .closing p { font-size: 1.15rem; color: #594643; }
+  .event-date { color: var(--red-dark); }
+  .event:nth-child(3), .event:nth-child(4) { background: var(--red-dark); border-color: var(--red-dark); }
+  .event:nth-child(3) .event-date, .event:nth-child(4) .event-date { color: #e2c27f; }
+  .event:nth-child(3) h3, .event:nth-child(4) h3 { color: var(--ivory); }
+  .event:nth-child(3) > p:not(.event-date), .event:nth-child(4) > p:not(.event-date) { color: #e8dbc1; }
+  .event:nth-child(3) a, .event:nth-child(4) a { color: #e2c27f; }
+</style>
+</head>
+<body>
+<main>
+<section class="art-section">
+<figure class="art-frame">
+<img src="assets/Madhubani Wedding Portrait_ Aneesh & Sayantani.png" alt="Madhubani painting of Bengali bride and groom Aneesh and Sayantani" />
+</figure>
+</section>
+<section class="invitation" id="invitation">
+<h1>We joyfully invite you to celebrate the wedding of</h1>
+<div class="names"><div class="name-block"><span>Aneesh</span><small>(S/o - Mrs Aparna and Apurba Kumar Paul)</small></div><b>&amp;</b><div class="name-block"><span>Sayantani</span><small>(D/o - Mrs Soma and Siddartha Saha)</small></div></div>
+<p class="invite-copy">Your presence and blessings will make our special occasions even more memorable.</p>
+<p class="family">The Paul Family</p>
+</section>
+<section class="celebrations" id="celebrations">
+<div class="events-wrap">
+<h2 class="events-heading">Wedding Events</h2>
+<div class="event-grid">
+<article class="event"><p class="event-date">24 January 2027</p><h3>Aiburobhat</h3><p>Rakarka, Rampurhat</p><a href="https://maps.app.goo.gl/BSp2QfazB545qFue9" target="_blank" rel="noreferrer">View location ↗</a></article>
+<article class="event"><p class="event-date">25 January 2027</p><h3>Gatra Haridra</h3><p>Rakarka, Rampurhat</p><a href="https://maps.app.goo.gl/BSp2QfazB545qFue9" target="_blank" rel="noreferrer">View location ↗</a></article>
+<article class="event event-main"><p class="event-date">26 January 2027</p><h3>Vivah</h3><p>Royal Palace Banquet<br />Uttarpara, Kolkata</p><a href="https://maps.app.goo.gl/kLHiciA1JXigwryf7" target="_blank" rel="noreferrer">View location ↗</a></article>
+<article class="event"><p class="event-date">28 January 2027</p><h3>Pritibhoj</h3><p>Maa Tara Anusthan Bhavan<br />Rampurhat, Birbhum</p><a href="https://maps.app.goo.gl/eJXA9KT4T1DeC4cG6" target="_blank" rel="noreferrer">View location ↗</a></article>
+</div>
+</div>
+<div class="closing">
+<p>We look forward to celebrating these beautiful moments with you.</p>
+</div>
+</section>
+</main>
+</body>
+</html>
